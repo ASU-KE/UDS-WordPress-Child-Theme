@@ -11,23 +11,29 @@
 	],
 	"homepage": "https://github.com/asu-ke-web-services/uds-wordpress-child-theme",
 	"require": {
-		"composer/installers": "^1.9",
-		"php": ">=5.6"
+		"composer/installers": "^2.3",
+		"php": ">=8.0"
 	},
 	"require-dev": {
 		"roave/security-advisories": "dev-master",
-		"wp-coding-standards/wpcs": "^2.3",
-		"wptrt/wpthemereview": "*",
-		"dealerdirect/phpcodesniffer-composer-installer": "^0.6",
-		"php-parallel-lint/php-parallel-lint": "^1.2"
+		"wp-coding-standards/wpcs": "^3.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"php-parallel-lint/php-parallel-lint": "^1.4"
+	},
+	"config": {
+		"allow-plugins": {
+			"composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
 	},
 	"scripts": {
-		"check:cs": ["@php ./vendor/squizlabs/php_codesniffer/bin/phpcs --runtime-set testVersion 5.6-"],
+		"check:cs": ["@php ./vendor/squizlabs/php_codesniffer/bin/phpcs --runtime-set testVersion 8.0-"],
 		"fix:cs": ["@php ./vendor/squizlabs/php_codesniffer/bin/phpcbf"],
 		"lint:php": ["@php ./vendor/bin/parallel-lint --exclude .git --exclude vendor ."]
 	},
 	"support": {
 		"issues": "https://github.com/asu-ke-web-services/uds-wordpress-child-theme/issues",
-		"source": "https://github.com/asu-ke-web-services/uds-wordpress-child-theme"
+		"source,": "https://github.com/asu-ke-web-services/uds-wordpress-child-theme"
 	}
 }
