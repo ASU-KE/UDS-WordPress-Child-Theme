@@ -5,9 +5,11 @@
 <p align="center">A child theme for <a href="https://github.com/ASU-KE/UDS-WordPress-Theme">UDS-WordPress</a></p>
 
 ## Version History
-
 - 2.0.0 
-  - Update gulp to latest build process.
+- 2.0.1
+  - Update Composer dependencies to versions without known security advisories and require PHP 8.0 or later.
+  - Replace the abandoned `wptrt/wpthemereview` package and move to WPCS 3.
+- 2.0.0 
   - Update resources to latest
   - src and dist folders. update enqueue 
   - remove features that belong in custom plugins
